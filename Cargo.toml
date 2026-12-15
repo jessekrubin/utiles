@@ -69,7 +69,7 @@ tower = { version = "0.5.3", features = ["timeout"] }
 tower-http = { version = "0.7", features = ["trace", "timeout", "add-extension", "util", "request-id", "compression-full", "cors"] }
 tracing = "0.1.44"
 tracing-subscriber = { version = "0.3.23", features = ["serde", "serde_json", "env-filter"] }
-walkdir = "2.5.0"
+walkdir = "3.1.0"
 xxhash-rust = { version = "0.8.19", features = ["xxh32", "xxh64", "xxh3", "const_xxh32", "const_xxh64", "const_xxh3"] }
 
 # Config for 'cargo dist'
