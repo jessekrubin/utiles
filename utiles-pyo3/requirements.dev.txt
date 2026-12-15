@@ -56,7 +56,7 @@ pluggy==1.7.0
     # via
     #   pytest
     #   pytest-cov
-pmtiles==3.8.1
+pmtiles==3.8.2
     # via -r utiles-pyo3/requirements.dev.in
 py-cpuinfo2==10.1.1
     # via pytest-benchmark
@@ -78,7 +78,7 @@ python-discovery==1.9.2
     # via
     #   nox
     #   virtualenv
-ruff==0.17.6
+ruff==0.17.7
     # via -r utiles-pyo3/requirements.dev.in
 sortedcontainers==2.4.0
     # via hypothesis
