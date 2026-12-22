@@ -79,7 +79,7 @@ python-discovery==1.9.2
     # via
     #   nox
     #   virtualenv
-ruff==0.17.7
+ruff==0.17.8
     # via -r utiles-pyo3/requirements.dev.in
 sortedcontainers==2.4.0
     # via hypothesis
