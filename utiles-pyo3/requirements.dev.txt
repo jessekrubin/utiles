@@ -28,16 +28,18 @@ hypothesis==6.177.1
     # via -r utiles-pyo3/requirements.dev.in
 iniconfig==2.3.1
     # via pytest
-librt==0.16.0
+librt==0.17.0
     # via mypy
 maturin==1.16.0
     # via -r utiles-pyo3/requirements.dev.in
 mercantile==1.2.1
     # via -r utiles-pyo3/requirements.dev.in
-mypy==2.4.1
+mypy==2.5.0
     # via -r utiles-pyo3/requirements.dev.in
 mypy-extensions==1.2.0
-    # via mypy
+    # via
+    #   librt
+    #   mypy
 nox==2026.10.20
     # via -r utiles-pyo3/requirements.dev.in
 packaging==26.3
