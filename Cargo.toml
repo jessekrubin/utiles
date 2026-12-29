@@ -46,7 +46,7 @@ indoc = "2.0.7"
 jiff = "1.0.1"
 json-patch = "6.0.0"
 md-5 = "0.11"
-mimalloc = { version = "0.1.52", default-features = false, features = [] }
+mimalloc = { version = "3.7.3", default-features = false, features = [] }
 noncrypto-digests = "0.4"
 num_cpus = "1.17.0"
 owo-colors = { version = "4.3.0", features = ["supports-color"] }
