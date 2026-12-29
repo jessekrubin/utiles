@@ -38,7 +38,7 @@ mypy==2.4.1
     # via -r utiles-pyo3/requirements.dev.in
 mypy-extensions==1.2.0
     # via mypy
-nox==2026.10.20
+nox==2026.12.24
     # via -r utiles-pyo3/requirements.dev.in
 packaging==26.3
     # via
